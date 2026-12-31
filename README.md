@@ -129,4 +129,4 @@ The design is inspired by the Passport in [Flighty](https://flighty.com). Thanks
 
 ## Disclaimer
 
-This script is AI-generated. It comes with no warranty, so use it at your own discretion.
+This script is AI-generated. Use it at your own discretion.
