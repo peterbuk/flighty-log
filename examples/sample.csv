@@ -1,0 +1,9 @@
+Date,Airline,Flight,From,To,Canceled,Diverted To,Gate Departure (Scheduled),Gate Departure (Actual),Gate Arrival (Scheduled),Gate Arrival (Actual),Aircraft Type Name
+Winter in Iceland,,,,,,,,,,,
+2025-01-18,ICE,1,YYZ,KEF,false,,2025-01-18T20:00,2025-01-18T20:12,2025-01-19T06:30,2025-01-19T06:25,Boeing 737 MAX 8
+2025-01-25,ICE,2,KEF,YYZ,false,,2025-01-25T17:00,2025-01-25T17:05,2025-01-25T18:10,2025-01-25T18:02,Boeing 737 MAX 8
+-,,,,,,,,,,,
+2025-04-03,ACA,3,YYZ,YVR,false,,2025-04-03T09:00,2025-04-03T09:20,2025-04-03T11:00,2025-04-03T11:08,Boeing 787-9
+Japan with friends,,,,,,,,,,,
+2025-10-10,JAL,4,YVR,NRT,false,,2025-10-10T13:00,2025-10-10T13:04,2025-10-11T15:00,2025-10-11T14:50,Boeing 787-9
+2025-10-20,ANA,5,HND,YVR,false,,2025-10-20T21:00,2025-10-20T21:15,2025-10-20T14:00,2025-10-20T13:55,Boeing 787-9

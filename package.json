@@ -1,0 +1,25 @@
+{
+  "name": "flighty-log",
+  "version": "1.0.0",
+  "description": "Turns a Flighty export into an animated map of your year in the air",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "make": "node make.mjs",
+    "clean-export": "node lib/clean.mjs"
+  },
+  "dependencies": {
+    "d3-geo": "^3.1.1",
+    "esbuild": "^0.28.2",
+    "puppeteer-core": "^26.3.0",
+    "topojson-client": "^3.1.0",
+    "world-atlas": "^2.0.2"
+  },
+  "optionalDependencies": {
+    "ffmpeg-static": "^5.2.0"
+  },
+  "engines": {
+    "node": ">=22.12"
+  },
+  "license": "MIT"
+}

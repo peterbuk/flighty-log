@@ -1,0 +1,13 @@
+node_modules/
+.cache/
+output/
+logos/
+
+# Personal flight data and finished videos stay on your computer
+*.csv
+!examples/*.csv
+flights/
+videos/
+*.mp4
+flights-*.html
+flights-*.jpg

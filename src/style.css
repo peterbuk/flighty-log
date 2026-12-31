@@ -1,0 +1,23 @@
+html, body { margin: 0; height: 100%; overflow: hidden; background: #e4d9fa; }
+#stage { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; overflow: hidden; transform-origin: 0 0; font-family: "D-DIN", sans-serif; color: #26106b; -webkit-font-smoothing: antialiased; }
+#stage * { box-sizing: border-box; }
+#stage > div { position: absolute; left: 0; top: 0; }
+canvas { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+#stage > .fade { top: auto; bottom: 0; width: 1080px; height: calc(695px + 305px * var(--end, 0)); background: linear-gradient(0deg, #e4d9fa 82%, #e4d9fa00); }
+.code { white-space: nowrap; opacity: 0; }
+.code b { display: block; font-size: 42px; line-height: 42px; background: #fff; border-radius: 13px; padding: 9px 13px 8px; box-shadow: 0 5px 18px #3a1f8a2b; }
+.tag { overflow: hidden; white-space: nowrap; background: #26106b; color: #fff; border-radius: 23px; padding: 10px 24px 10px 10px; font-weight: 700; font-size: 50px; line-height: 60px; box-shadow: 0 12px 30px #26106b40; }
+.tag > div { display: flex; align-items: center; gap: 14px; }
+.tag img { width: 66px; height: 66px; border-radius: 15px; }
+#stage > .trip { left: 80px; top: 1356px; max-width: 920px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-weight: 700; font-size: 48px; line-height: 58px; color: #6d4bd1; }
+#stage > .leg { left: 80px; top: 1438px; width: 920px; display: flex; align-items: center; gap: 28px; }
+.leg img { width: 120px; height: 120px; border-radius: 28px; box-shadow: 0 0 0 2px #26106b14; }
+.leg h1 { margin: 0; max-width: 772px; font-size: 72px; line-height: 76px; height: 76px; display: flex; align-items: flex-end; white-space: nowrap; letter-spacing: -.01em; }
+.leg p { margin: 6px 0 0; font-size: 42px; line-height: 48px; color: #5236ad; display: flex; gap: 40px; -webkit-text-stroke: .7px currentColor; }
+#stage > .rule { left: 80px; top: 1644px; width: 920px; height: 5px; border-radius: 3px; background: #cdbdf0; }
+.rule i { display: block; height: 5px; border-radius: 3px; background: #26106b; }
+.stat { transform-origin: 0 0; white-space: nowrap; }
+.stat b { display: block; font-size: 48px; line-height: 50px; height: 50px; letter-spacing: -.01em; font-variant-numeric: tabular-nums; }
+.stat b i { font-style: normal; font-weight: 400; font-size: .8em; margin-left: 1px; }
+.stat span { display: block; font-size: 30px; line-height: 36px; color: #5236ad; -webkit-text-stroke: .5px currentColor; }
+#stage > .head { left: 80px; top: 1064px; font-weight: 700; font-size: 62px; line-height: 70px; opacity: 0; white-space: nowrap; transform-origin: 0 0; }
