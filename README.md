@@ -2,6 +2,19 @@
 
 Turns your [Flighty](https://flighty.com) export into an animated map of your year: a tall 1080 × 1920 video for social media, plus a web page that plays the same thing.
 
+<p align="center">
+  <img src="docs/demo.gif" width="300" alt="Animated map: a plane flies each trip in turn, with the airline, cities, date and miles below, then the year's totals">
+</p>
+
+<p align="center">
+  <img src="docs/title.jpg" width="23%" alt="Title screen: 2025 in flights, over a map of every route">
+  <img src="docs/flight.jpg" width="23%" alt="A flight from Toronto to Reykjavík, part of a trip named Winter in Iceland">
+  <img src="docs/trip.jpg" width="23%" alt="A flight from Tokyo to Vancouver, part of a trip named Japan with friends">
+  <img src="docs/totals.jpg" width="23%" alt="Closing totals: miles, flights, time in the air, airports and airlines">
+</p>
+
+<p align="center"><em>Made from the sample flights in this project. The real video is sharper and smoother than this GIF.</em></p>
+
 It runs on your own computer, and your flights are not uploaded anywhere.
 
 ## What you need
@@ -125,7 +138,7 @@ The design is inspired by the Passport in [Flighty](https://flighty.com). Thanks
 - **Map:** Natural Earth
 - **Airports:** OurAirports and OpenFlights (ODbL)
 - **Font:** D-DIN (SIL Open Font License, in `fonts/`)
-- **Airline logos:** not included; they belong to the airlines
+- **Airline logos:** logo files aren't included; they belong to the airlines
 
 ## Disclaimer
 
